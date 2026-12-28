@@ -5,7 +5,31 @@
         <description>Recent content in Tags on Lyi</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-CN</language>
-        <lastBuildDate>Mon, 12 Oct 2026 13:21:00 +0800</lastBuildDate><atom:link href="https://bxycode000.github.io/blog/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Mon, 28 Dec 2026 16:00:00 +0800</lastBuildDate><atom:link href="https://bxycode000.github.io/blog/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>AI</title>
+            <link>https://bxycode000.github.io/blog/tags/ai/</link>
+            <pubDate>Mon, 28 Dec 2026 16:00:00 +0800</pubDate>
+            <guid>https://bxycode000.github.io/blog/tags/ai/</guid>
+            <description></description>
+        </item><item>
+            <title>Claude Code</title>
+            <link>https://bxycode000.github.io/blog/tags/claude-code/</link>
+            <pubDate>Mon, 28 Dec 2026 16:00:00 +0800</pubDate>
+            <guid>https://bxycode000.github.io/blog/tags/claude-code/</guid>
+            <description></description>
+        </item><item>
+            <title>HTML</title>
+            <link>https://bxycode000.github.io/blog/tags/html/</link>
+            <pubDate>Mon, 28 Dec 2026 16:00:00 +0800</pubDate>
+            <guid>https://bxycode000.github.io/blog/tags/html/</guid>
+            <description></description>
+        </item><item>
+            <title>工作流</title>
+            <link>https://bxycode000.github.io/blog/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</link>
+            <pubDate>Mon, 28 Dec 2026 16:00:00 +0800</pubDate>
+            <guid>https://bxycode000.github.io/blog/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</guid>
+            <description></description>
+        </item><item>
             <title>RPA</title>
             <link>https://bxycode000.github.io/blog/tags/rpa/</link>
             <pubDate>Mon, 12 Oct 2026 13:21:00 +0800</pubDate>
@@ -28,12 +52,6 @@
             <link>https://bxycode000.github.io/blog/tags/%E8%B4%A2%E5%8A%A1/</link>
             <pubDate>Mon, 12 Oct 2026 12:29:00 +0800</pubDate>
             <guid>https://bxycode000.github.io/blog/tags/%E8%B4%A2%E5%8A%A1/</guid>
-            <description></description>
-        </item><item>
-            <title>AI</title>
-            <link>https://bxycode000.github.io/blog/tags/ai/</link>
-            <pubDate>Mon, 12 Oct 2026 12:26:00 +0800</pubDate>
-            <guid>https://bxycode000.github.io/blog/tags/ai/</guid>
             <description></description>
         </item><item>
             <title>思考</title>

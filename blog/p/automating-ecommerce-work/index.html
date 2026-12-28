@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
 
 
-<link rel="stylesheet" href="/blog/scss/style.min.1b5f082193b82df1fb0878cd54dde76c094a1e11f98784931e8fe39f03ac2684.css"><meta property='og:title' content="电商工作的自动化">
+<link rel="stylesheet" href="/blog/scss/style.min.d5bb2afc072698872e59afe5f3dc279d61799b7136f939de5e238d19e29f4da1.css"><meta property='og:title' content="电商工作的自动化">
 <meta property='og:description' content="有逻辑的、重复性的电商工作流，可以用 AI + RPA 来完成；一个例子是把商品卖点翻译成消费者的买点。">
 <meta property='og:url' content='https://bxycode000.github.io/blog/p/automating-ecommerce-work/'>
 <meta property='og:site_name' content='Lyi'>
@@ -25,6 +25,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/blog/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/blog/favicon-192.png">
 <script src="/blog/js/split-text.min.fa222c056e0adbab6b441640276b07ef14a157e26626b03e12720926ecc838e0.js" integrity="sha256-&#43;iIsBW4K26trRBZAJ2sH7xShV&#43;JmJrA&#43;EnIJJuzIOOA=" defer></script>
+<script src="/blog/js/reading-rail.min.2562d624d868a214ec455dc5f493bc84b67c8c15ffcf15795d802d34efc0e992.js" integrity="sha256-JWLWJNhoohTsRV3F9JO8hLZ8jBX/zxV5XYAtNO/A6ZI=" defer></script>
 <meta property="og:image" content="https://bxycode000.github.io/images/og-cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -34,8 +35,7 @@
 
     </head>
     <body class="
-    article-page
-    ">
+    article-page">
     <script>
         (function() {
             const colorSchemeKey = 'StackColorScheme';
@@ -283,8 +283,6 @@
     </ol>
 </aside>
 
-    
-
             <main class="main full-width">
     <article class="main-article">
     <header class="article-header">
@@ -445,7 +443,7 @@
 </aside>
 
 
-     
+
     
         
 
@@ -460,7 +458,7 @@
 
     <div class="footer-stats">
     <span class="footer-stat footer-stat--running">本博客已稳定运行 <b class="running-days" id="runningdays" data-start="2026-10-16">73</b> 天</span>
-    <span class="footer-stat footer-stat--count">发表了 <b>5</b> 篇文章 · 总计 <b>638</b> 字</span>
+    <span class="footer-stat footer-stat--count">发表了 <b>6</b> 篇文章 · 总计 <b>4千</b> 字</span>
 </div>
 <script>
 (function () {
@@ -504,17 +502,18 @@
 
 
 
+
 <script type="module">
     import gallery from '\/blog\/ts\/gallery.js';
 
     const articleContent = document.querySelector('.article-content');
     const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
-    
+
     if (shouldLoad) {
         gallery(articleContent);
 
-        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
-        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+        const PhotoSwipeLightbox = (await import("\/blog\/vendor\/photoswipe\/photoswipe-lightbox.esm.min.b82c385604f90cc77082d8e1bd4f5ef7c9d3da62d95dcc3ff1691a4eb0dddd12.js")).default;
+        const styleHref = "\/blog\/vendor\/photoswipe\/photoswipe.min.7354347c3134f12d4f8abc8cf1a462f9ab2fbdd45e8f8807b798fdf05b8de2fa.css";
 
         const styleTag = document.createElement('link');
         styleTag.rel = 'stylesheet';
@@ -524,7 +523,7 @@
         const lightbox = new PhotoSwipeLightbox({
             gallerySelector: '.article-content',
             childSelector: 'figure a.image-link',
-            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+            pswpModule: () => import("\/blog\/vendor\/photoswipe\/photoswipe.esm.min.542069771beb34dc461cdb9374da8af643c591ebf65d8ec36331dd9a0681ebd4.js")
         });
         lightbox.init();
     }
@@ -533,8 +532,26 @@
     
 
             </main>
-        </div>
-        
+        </div><div class="reading-topbar" aria-hidden="true"><span class="reading-topbar-fill" data-rail-topbar></span></div>
+
+<aside class="article-rail" aria-label="阅读导航">
+    <div class="rail-title">
+        <a href="#">电商工作的自动化</a>
+    </div>
+
+    <div class="rail-label rail-label--prog">阅读进度</div>
+    <div class="rail-prog" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="文章阅读进度">
+        <span class="rail-bar" aria-hidden="true"><b data-rail-fill></b><span data-rail-rest>░░░░░░░░░░░░░░░░░░░░░░░░░░░░</span></span>
+        <span class="rail-meta"><span class="rail-pct" data-rail-pct>00%</span><span class="rail-time">1 分钟</span></span>
+    </div>
+
+    <a class="rail-top" href="#"><span class="rail-br" aria-hidden="true">↑</span>回到顶部</a>
+</aside>
+
+
+
+
+
 <script type="text/javascript" src="/blog/ts/main.aacde0fe843a61e74e2ce59e0ca339c689d89deeb1a57cd187661e9d0df02c5b.js" defer></script>
 
 
