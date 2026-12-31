@@ -1,122 +1,109 @@
-<!DOCTYPE html>
-<html lang="zh-CN" dir="ltr">
-    <head><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="为什么以及如何用 HTML 代替 Markdown，产出更丰富、更易读、也更易分享的 Claude Code 成果。">
-<title>用 Claude Code：HTML 不可思议的有效性</title>
-
-
-<link rel="canonical" href="https://bxycode000.github.io/blog/p/claude-code-html-effectiveness/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
-
-
-<link rel="stylesheet" href="/blog/scss/style.min.d5bb2afc072698872e59afe5f3dc279d61799b7136f939de5e238d19e29f4da1.css"><meta property='og:title' content="用 Claude Code：HTML 不可思议的有效性">
+<!doctype html>
+<html lang="zh-cn" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151512">
+  <meta name="description" content="为什么以及如何用 HTML 代替 Markdown，产出更丰富、更易读、也更易分享的 Claude Code 成果。">
+  <meta name="fata-base-url" content="https://bxycode000.github.io/blog/">
+  <title>用 Claude Code：HTML 不可思议的有效性 · Lyi</title>
+  <link rel="canonical" href="https://bxycode000.github.io/blog/p/claude-code-html-effectiveness/">
+  <meta property='og:title' content="用 Claude Code：HTML 不可思议的有效性">
 <meta property='og:description' content="为什么以及如何用 HTML 代替 Markdown，产出更丰富、更易读、也更易分享的 Claude Code 成果。">
 <meta property='og:url' content='https://bxycode000.github.io/blog/p/claude-code-html-effectiveness/'>
 <meta property='og:site_name' content='Lyi'>
 <meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='Claude Code' /><meta property='article:tag' content='HTML' /><meta property='article:tag' content='AI' /><meta property='article:tag' content='工作流' /><meta property='article:published_time' content='2026-12-28T16:00:00&#43;08:00'/><meta property='article:modified_time' content='2026-12-28T16:00:00&#43;08:00'/>
 <meta name="twitter:title" content="用 Claude Code：HTML 不可思议的有效性">
-<meta name="twitter:description" content="为什么以及如何用 HTML 代替 Markdown，产出更丰富、更易读、也更易分享的 Claude Code 成果。"><link rel="icon" href="/blog/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="32x32" href="/blog/favicon-32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/blog/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/blog/favicon-192.png">
-<script src="/blog/js/split-text.min.fa222c056e0adbab6b441640276b07ef14a157e26626b03e12720926ecc838e0.js" integrity="sha256-&#43;iIsBW4K26trRBZAJ2sH7xShV&#43;JmJrA&#43;EnIJJuzIOOA=" defer></script>
-<script src="/blog/js/reading-rail.min.2562d624d868a214ec455dc5f493bc84b67c8c15ffcf15795d802d34efc0e992.js" integrity="sha256-JWLWJNhoohTsRV3F9JO8hLZ8jBX/zxV5XYAtNO/A6ZI=" defer></script>
-<meta property="og:image" content="https://bxycode000.github.io/images/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Lyi · 跨境电商、自动化与阅读记录">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://bxycode000.github.io/images/og-cover.png">
+<meta name="twitter:description" content="为什么以及如何用 HTML 代替 Markdown，产出更丰富、更易读、也更易分享的 Claude Code 成果。">
+  <meta property="og:image" content="https://bxycode000.github.io/blog/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lyi · 跨境电商、自动化与阅读记录">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bxycode000.github.io/blog/images/og-cover.png">
+  <link rel="icon" href="/blog/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/blog/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/blog/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/blog/favicon-192.png">
+  <link rel="alternate" type="application/rss+xml" title="Lyi" href="/blog/index.xml">
+  <link rel="stylesheet" href="/blog/fata/tokens.css">
+  <link rel="stylesheet" href="/blog/fata/theme.css"><link rel="stylesheet" href="/blog/vendor/photoswipe/photoswipe.css">
+  <script>try{if(localStorage.getItem('fata-theme')==='morning'){document.documentElement.dataset.theme='morning';document.querySelector('meta[name="theme-color"]').content='#F1EBDD';}}catch(e){}</script>
+  <script src="/blog/fata/theme.js" defer></script>
+  <script src="/blog/fata/reading-rail-bridge.js" defer></script>
+  <script src="/blog/js/reading-rail.js" defer></script></head><body class="fata-body  fata-body--article">
+  <a class="fata-skip-link" href="#main-content">跳到手稿正文</a>
+  <div class="fata-paper" aria-hidden="true"></div>
+  <div class="fata-shell">
+    <header class="fata-mobile-head">
+      <a href="/blog/" class="fata-mobile-brand"><img src="/blog/fata/images/keeper-avatar.jpg" width="36" height="36" alt="">Lyi<small>记忆之馆</small></a>
+      <div><button type="button" class="fata-icon-button" data-search-open aria-label="打开馆中索引">索引 <kbd>Ctrl K</kbd></button><button type="button" class="fata-icon-button fata-menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="fata-navigation">路径</button></div>
+    </header><aside class="fata-sidebar" id="fata-navigation" aria-label="馆的导航">
+  <a class="fata-brand" href="/blog/" aria-label="Lyi，返回门厅">
+    <picture class="fata-brand__avatar"><source srcset="/blog/fata/images/keeper-avatar.webp" type="image/webp"><img src="/blog/fata/images/keeper-avatar.jpg" width="72" height="72" alt="Lyi 的头像"></picture>
+    <span><strong>Lyi</strong><small>A HOUSE OF MEMORIES</small></span>
+  </a>
+  <nav class="fata-nav" aria-label="主导航">
+    <p class="fata-eyebrow">THE HOUSE / 馆中路径</p>
+    <a href="/blog/" ><span class="fata-nav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
 
-    </head>
-    <body class="
-    article-page">
-    <script>
-        (function() {
-            const colorSchemeKey = 'StackColorScheme';
-            if(!localStorage.getItem(colorSchemeKey)){
-                localStorage.setItem(colorSchemeKey, "auto");
-            }
-        })();
-    </script><script>
-    (function() {
-        const colorSchemeKey = 'StackColorScheme';
-        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
-        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
 
-        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
-            
+</span><span>门厅</span><small>开启</small></a><a href="/blog/about/" ><span class="fata-nav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
 
-            document.documentElement.dataset.scheme = 'dark';
-        } else {
-            document.documentElement.dataset.scheme = 'light';
-        }
-    })();
-</script>
-<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
-    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="切换菜单">
-        <span class="hamburger-box">
-            <span class="hamburger-inner"></span>
-        </span>
-    </button>
 
-    <header>
-        <figure class="site-avatar">
-                <a href="/blog/">
-                    <picture>
-                        <source srcset="/blog/images/avatar-256.webp" type="image/webp">
-                        <img src="/blog/images/avatar-256.jpg"
-                            width="256"
-                            height="256"
-                            class="site-logo"
-                            loading="eager"
-                            decoding="async"
-                            alt="Lyi">
-                    </picture>
-                </a>
-                
-            </figure>
-        
+</span><span>关于</span><small>开启</small></a><a href="/blog/archives/" ><span class="fata-nav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
 
-        <div class="site-meta">
-            <p class="site-name"><a href="/blog/">Lyi</a></p>
-            <h2 class="site-description"><a href="https://bxycode000.github.io/">这里</a>，是英雄启程的地方...</h2>
-        </div>
-    </header><ol class="menu-social">
-            
-                <li>
-                    <a
-                        href='https://github.com/bxycode000'
-                        
-                        title="GitHub"
-                        rel="me"
-                    >
-                        
-                        
-                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+</span><span>博文</span><small>开启</small></a><a href="/blog/reading/" ><span class="fata-nav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-book" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M5 4h4a2 2 0 0 1 2 2v12a2 2 0 0 0 -2 -2h-4z" />
+  <path d="M19 4h-4a2 2 0 0 0 -2 2v12a2 2 0 0 1 2 -2h4z" />
+</svg>
+</span><span>阅读</span><small>开启</small></a><a href="/blog/wuyu/" ><span class="fata-nav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-wuyu" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M5 4h4a2 2 0 0 1 2 2v12a2 2 0 0 0 -2 -2h-4z" />
+  <path d="M19 4h-4a2 2 0 0 0 -2 2v12a2 2 0 0 1 2 -2h4z" />
+  <path d="M12 8v8" />
+  <path d="M12 2l.6 1.6 1.6 .4 -1.6 .4 -.6 1.6 -.6 -1.6 -1.6 -.4 1.6 -.4z" fill="currentColor" stroke="none" />
+</svg>
+</span><span>物语</span><small>开启</small></a><a href="/blog/friends/" ><span class="fata-nav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart-handshake" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M19.5 12.572 12 20l-7.5-7.428A5 5 0 1 1 12 6.006a5 5 0 1 1 7.5 6.572"/>
+  <path d="M12 6 8.707 9.293a1 1 0 0 0 0 1.414l.543.543c.69.69 1.81.69 2.5 0l1-1a3.182 3.182 0 0 1 4.5 0l2.25 2.25"/>
+  <path d="M12.5 15.5l2 2"/>
+  <path d="M15 13l2 2"/>
+</svg>
+</span><span>链接</span><small>开启</small></a>
+    <button class="fata-search-open" type="button" data-search-open aria-keyshortcuts="Control+K Meta+K"><span class="fata-nav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+</span><span>馆中索引</span><kbd>Ctrl K</kbd></button>
+  </nav>
+  <nav class="fata-social" aria-label="守馆人的外部链接"><a href="https://github.com/bxycode000" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub（新窗口）"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
   <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" />
 </svg>
 
 
-
-                        
-                    </a>
-                </li>
-            
-                <li>
-                    <a
-                        href='/blog/portfolio/'
-                        
-                        title="CV"
-                        rel="me"
-                    >
-                        
-                        
-                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-cv" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<span>GitHub</span></a><a href="/blog/portfolio/"  title="CV" aria-label="CV"><svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-cv" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
   <rect x="3" y="4" width="18" height="16" rx="2" />
   <circle cx="8.5" cy="10.5" r="2" />
@@ -125,253 +112,27 @@
   <path d="M14.5 12.5h4" />
   <path d="M14.5 16h2.5" />
 </svg>
-
-                        
-                    </a>
-                </li>
-            
-        </ol><ol class="menu" id="main-menu">
-        
-        
-        
-        <li >
-            <a href='/blog/' >
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <polyline points="5 12 3 12 12 3 21 12 19 12" />
-  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
-  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
-</svg>
-
-
-
-                
-                <span>主页</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/blog/about/' >
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="7" r="4" />
-  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
-</svg>
-
-
-
-                
-                <span>关于</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/blog/archives/' >
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <rect x="3" y="4" width="18" height="4" rx="2" />
-  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
-  <line x1="10" y1="12" x2="14" y2="12" />
-</svg>
-
-
-
-                
-                <span>博文</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/blog/reading/' >
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-book" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M5 4h4a2 2 0 0 1 2 2v12a2 2 0 0 0 -2 -2h-4z" />
-  <path d="M19 4h-4a2 2 0 0 0 -2 2v12a2 2 0 0 1 2 -2h4z" />
-</svg>
-
-                
-                <span>阅读</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/blog/wuyu/' >
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-wuyu" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M5 4h4a2 2 0 0 1 2 2v12a2 2 0 0 0 -2 -2h-4z" />
-  <path d="M19 4h-4a2 2 0 0 0 -2 2v12a2 2 0 0 1 2 -2h4z" />
-  <path d="M12 8v8" />
-  <path d="M12 2l.6 1.6 1.6 .4 -1.6 .4 -.6 1.6 -.6 -1.6 -1.6 -.4 1.6 -.4z" fill="currentColor" stroke="none" />
-</svg>
-
-                
-                <span>物语</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/blog/friends/' >
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-heart-handshake" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
-  <path d="M19.5 12.572 12 20l-7.5-7.428A5 5 0 1 1 12 6.006a5 5 0 1 1 7.5 6.572"/>
-  <path d="M12 6 8.707 9.293a1 1 0 0 0 0 1.414l.543.543c.69.69 1.81.69 2.5 0l1-1a3.182 3.182 0 0 1 4.5 0l2.25 2.25"/>
-  <path d="M12.5 15.5l2 2"/>
-  <path d="M15 13l2 2"/>
-</svg>
-
-                
-                <span>链接</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/blog/search/' >
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="10" cy="10" r="7" />
-  <line x1="21" y1="21" x2="15" y2="15" />
-</svg>
-
-
-
-                
-                <span>搜索</span>
-            </a>
-        </li>
-        
-        <li class="menu-bottom-section">
-            <ol class="menu">
-
-                
-                    <li id="dark-mode-toggle">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="8" cy="12" r="2" />
-  <rect x="2" y="6" width="20" height="12" rx="6" />
-</svg>
-
-
-
-                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="16" cy="12" r="2" />
-  <rect x="2" y="6" width="20" height="12" rx="6" />
-</svg>
-
-
-
-                        <span>暗色模式</span>
-                    </li>
-                
-            </ol>
-        </li>
-    </ol>
+<span>CV</span></a>
+  </nav>
+  <div class="fata-sidebar__foot">
+    <p>不是每一次回望，<br>都能抵达同一个过去。</p>
+    <a href="/blog/index.xml">RSS · 订阅手记 <span aria-hidden="true">↗</span></a>
+  </div>
 </aside>
 
-            <main class="main full-width">
-    <article class="main-article">
-    <header class="article-header">
-
-    <div class="article-details">
-    
-    <header class="article-category">
-        
-            
-            
-            
-            <a href="/blog/categories/ai/" style="background-color: hsl(167, 60%, 84%); color: hsl(167, 60%, 15%);">
-                AI
-            </a>
-        
-    </header>
-    
-
-    <div class="article-title-wrapper">
-        
-        <h1 class="article-title">
-            <a href="/blog/p/claude-code-html-effectiveness/">用 Claude Code：HTML 不可思议的有效性</a>
-        </h1>
-        
-
-        
-        <p class="article-subtitle">
-            为什么以及如何用 HTML 代替 Markdown，产出更丰富、更易读、也更易分享的 Claude Code 成果。
-        </p>
-        
+    <main class="fata-main" id="main-content" tabindex="-1"><article class="fata-manuscript main-article" data-reading-root>
+  <header class="fata-manuscript__header">
+    <p class="fata-eyebrow">AN UNFOLDED MANUSCRIPT</p>
+    <h1 class="article-title">用 Claude Code：HTML 不可思议的有效性</h1>
+    <p class="fata-manuscript__description">为什么以及如何用 HTML 代替 Markdown，产出更丰富、更易读、也更易分享的 Claude Code 成果。</p>
+    <div class="fata-manuscript__meta">
+      <time datetime="2026-12-28">2026 · 12 · 28</time>
+      <span>4586 字</span><span>10 分钟阅读</span>
+      <span>AI</span>
     </div>
-
-    
-    
-    
-    
-    
-
-    
-    <footer class="article-meta">
-        
-            <div class="inline-meta">
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
-  <circle cx="18" cy="18" r="4" />
-  <path d="M15 3v4" />
-  <path d="M7 3v4" />
-  <path d="M3 11h16" />
-  <path d="M18 16.496v1.504l1 1" />
-</svg>
-                    <time class="article-time--published" datetime='2026-12-28T16:00:00&#43;08:00'>2026 年 12 月 28 日</time>
-                
-
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <polyline points="12 7 12 12 15 15" />
-</svg>
-
-
-
-                    <time class="article-time--reading">
-                        阅读时长: 8 分钟
-                    </time>
-                
-            </div>
-        
-
-        
-
-        
-    </footer>
-    
-</div>
-
-</header>
-
-    
-    <aside class="article-toc">
-        <details>
-            <summary>
-                <div class="article-toc-title">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 6l6 6l-6 6" /></svg>
-                    <span>目录</span>
-                </div>
-            </summary>
-            <nav class="toc-nav">
-                
+  </header>
+  
+  <details class="fata-manuscript__mobile-toc"><summary>手稿目录 <span>展开 / 收起</span></summary><nav id="TableOfContents">
   <ul>
     <li><a href="#为什么用-html">为什么用 HTML？</a>
       <ul>
@@ -401,16 +162,10 @@
     </li>
     <li><a href="#与-claude-保持同步">与 Claude 保持同步</a></li>
   </ul>
-
-            </nav>
-        </details>
-    </aside>
-    
-
-    <section class="article-content">
-    
-    
-    
+</nav></details>
+  
+  <div class="fata-manuscript__rule" aria-hidden="true"><span>✧</span></div>
+  <div class="article-content">
     <blockquote>
         <p>同步测试｜本文内容同步自 Anthropic 官方博客 <a class="link" href="https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/"  target="_blank" rel="noopener"
     >Using Claude Code: The unreasonable effectiveness of HTML</a>，作者 Thariq Shihipar（Member of Technical Staff），原文发表于 2026-05-20。原文及图片版权归原作者与 Anthropic 所有，此处中文译文仅供个人学习与版式测试，如有出入请以原文为准。</p>
@@ -424,7 +179,8 @@
 <h2 id="为什么用-html">为什么用 HTML？
 </h2><p>对于我现在用 Claude Code 做的这类工作，有几个原因让 HTML 比 Markdown 更合适：</p>
 <h3 id="信息密度">信息密度
-</h3><p><img alt="一个 HTML 文件可以承载的八种信息：表格、设计、插图、代码、交互、工作流、空间布局和图片。" class="gallery-image" data-flex-basis="411px" data-flex-grow="171" height="840" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-01.png" srcset="/blog/p/claude-code-html-effectiveness/img-01_hu_fa3230ea6e4efe60.png 800w, /blog/p/claude-code-html-effectiveness/img-01.png 1440w" width="1440"></p>
+</h3><p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-01.png" class="image-link" data-pswp-width="1440" data-pswp-height="840" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-01.png" width="1440" height="840" alt="一个 HTML 文件可以承载的八种信息：表格、设计、插图、代码、交互、工作流、空间布局和图片。" loading="lazy" decoding="async"></a><figcaption>一个 HTML 文件可以承载的八种信息：表格、设计、插图、代码、交互、工作流、空间布局和图片。</figcaption></figure>
+</p>
 <p>与 Markdown 相比，HTML 能承载丰富得多的信息。它当然可以做标题、格式之类简单的文档结构，但它还能表达各种其他信息，比如：</p>
 <ul>
 <li>用表格呈现表格数据</li>
@@ -438,10 +194,12 @@
 </ul>
 <p>在我看来，Claude 能读的信息里，几乎没有哪一类是不能用 HTML 高效表达的。这让 HTML 成为模型向你传递深度信息、也让你审阅这些信息的一种非常高效的方式。</p>
 <p>我发现，如果做不到这一点，模型在 Markdown 里就会做一些效率更低的事，比如画 ASCII 图，或者——我最喜欢的一种——用 Unicode 字符来估算颜色。</p>
-<p><img alt="用 Markdown 代码块画出的配色方案：十六进制色值旁边是用阴影字符拼出来的色块。" class="gallery-image" data-flex-basis="482px" data-flex-grow="201" height="340" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-02.png" width="684"></p>
+<p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-02.png" class="image-link" data-pswp-width="684" data-pswp-height="340" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-02.png" width="684" height="340" alt="用 Markdown 代码块画出的配色方案：十六进制色值旁边是用阴影字符拼出来的色块。" loading="lazy" decoding="async"></a><figcaption>用 Markdown 代码块画出的配色方案：十六进制色值旁边是用阴影字符拼出来的色块。</figcaption></figure>
+</p>
 <p><em>当只能用 Markdown 时，一个配色方案看起来是这样的。</em></p>
 <h3 id="视觉清晰与易读">视觉清晰与易读
-</h3><p><img alt="同一份支付服务规格说明的两种形态。Markdown 版：一份 240 行的标题与段落文件，只能一路滚动。HTML 版：一个带有 Overview、API 和 Rollout 标签页的页面，包含延迟目标提示框、按地区划分的流量图表，以及一份待解决问题清单。" class="gallery-image" data-flex-basis="468px" data-flex-grow="195" height="840" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-03.png" srcset="/blog/p/claude-code-html-effectiveness/img-03_hu_be59eba16c59fec1.png 800w, /blog/p/claude-code-html-effectiveness/img-03_hu_8a2888dcaedad0b1.png 1600w, /blog/p/claude-code-html-effectiveness/img-03.png 1640w" width="1640"></p>
+</h3><p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-03.png" class="image-link" data-pswp-width="1640" data-pswp-height="840" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-03.png" width="1640" height="840" alt="同一份支付服务规格说明的两种形态。Markdown 版：一份 240 行的标题与段落文件，只能一路滚动。HTML 版：一个带有 Overview、API 和 Rollout 标签页的页面，包含延迟目标提示框、按地区划分的流量图表，以及一份待解决问题清单。" loading="lazy" decoding="async"></a><figcaption>同一份支付服务规格说明的两种形态。Markdown 版：一份 240 行的标题与段落文件，只能一路滚动。HTML 版：一个带有 Overview、API 和 Rollout 标签页的页面，包含延迟目标提示框、按地区划分的流量图表，以及一份待解决问题清单。</figcaption></figure>
+</p>
 <p>随着 Claude 能处理越来越复杂的工作，它写出的规格说明和计划也越来越长。我发现自己通常不会真的去读超过 100 行的 Markdown 文件，更不可能让组织里的其他人去读。</p>
 <p>但 HTML 文档要好读得多，因为 Claude 可以用标签页、插图和链接把结构在视觉上组织得便于浏览。它甚至可以做成响应式，让你根据设备以不同的方式阅读。</p>
 <h3 id="易于分享">易于分享
@@ -450,7 +208,8 @@
     >轻松地分享链接</a>。同事可以在任何地方打开它，也能方便地引用它。</p>
 <p>如果你的规格说明、报告或 PR 说明是 HTML 的，别人真正去读它的概率会高得多。</p>
 <h3 id="双向交互">双向交互
-</h3><p><img alt="一个 checkout-button.html 页面：有悬停动画时长、缩放和阴影模糊的滑块，一个弹性缓动开关，以及一个“复制为提示词”按钮；复制出的参数会被粘贴进 Claude Code，用来更新 CheckoutButton.tsx。" class="gallery-image" data-flex-basis="456px" data-flex-grow="190" height="800" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-04.png" srcset="/blog/p/claude-code-html-effectiveness/img-04_hu_3cd672ee4de36a8f.png 800w, /blog/p/claude-code-html-effectiveness/img-04.png 1520w" width="1520"></p>
+</h3><p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-04.png" class="image-link" data-pswp-width="1520" data-pswp-height="800" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-04.png" width="1520" height="800" alt="一个 checkout-button.html 页面：有悬停动画时长、缩放和阴影模糊的滑块，一个弹性缓动开关，以及一个“复制为提示词”按钮；复制出的参数会被粘贴进 Claude Code，用来更新 CheckoutButton.tsx。" loading="lazy" decoding="async"></a><figcaption>一个 checkout-button.html 页面：有悬停动画时长、缩放和阴影模糊的滑块，一个弹性缓动开关，以及一个“复制为提示词”按钮；复制出的参数会被粘贴进 Claude Code，用来更新 CheckoutButton.tsx。</figcaption></figure>
+</p>
 <p>HTML 还能让你<a class="link" href="https://x.com/trq212/status/2017024445244924382"  target="_blank" rel="noopener"
     >与文档互动</a>。比如，你可以让它加上滑块或旋钮来调整设计，或者让你微调算法里的不同选项、看看会发生什么。你还可以让它把这些改动整理成一段提示词，方便复制回 Claude Code。</p>
 <p>在有用的时候，这能让你为正在处理的具体问题搭建一个专属的编辑环境。</p>
@@ -469,7 +228,8 @@
 <h3 id="规格规划与探索">规格、规划与探索
 </h3><p>HTML 是 Claude 深入问题的丰富画布。开始处理一个问题时，我期待的是一张由 HTML 文件织成的网，而不是一份简单的 Markdown 计划。比如，我可能会先让 Claude Code 头脑风暴，做出几个不同方案的探索稿；然后让它深入展开其中一个，也许做出界面原型或示例；最后，当我感觉差不多时，再让它写一份实现计划。对计划满意后，我会新建一个会话，把这些文件都传进去让它实现。</p>
 <p>做验证时，我还会让验证智能体读这些文件，这样它对需求会有更全面的上下文。</p>
-<p><img alt="一个题为“Pick an approach”的 HTML 页面，把防抖搜索的三种方案并排放在 A、B、C 三张卡片里，每张都有代码和优缺点；B 被选中。" class="gallery-image" data-flex-basis="384px" data-flex-grow="160" height="1280" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-05.png" srcset="/blog/p/claude-code-html-effectiveness/img-05_hu_9268d8f2f8b8ac02.png 800w, /blog/p/claude-code-html-effectiveness/img-05_hu_7aea201220956f7d.png 1600w, /blog/p/claude-code-html-effectiveness/img-05.png 2048w" width="2048"></p>
+<p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-05.png" class="image-link" data-pswp-width="2048" data-pswp-height="1280" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-05.png" width="2048" height="1280" alt="一个题为“Pick an approach”的 HTML 页面，把防抖搜索的三种方案并排放在 A、B、C 三张卡片里，每张都有代码和优缺点；B 被选中。" loading="lazy" decoding="async"></a><figcaption>一个题为“Pick an approach”的 HTML 页面，把防抖搜索的三种方案并排放在 A、B、C 三张卡片里，每张都有代码和优缺点；B 被选中。</figcaption></figure>
+</p>
 <p><em>探索：把几个方案并排放在一页里，附上各自的取舍。</em></p>
 <p><strong>示例提示词：</strong></p>
 <ul>
@@ -483,7 +243,8 @@
 </ul>
 <h3 id="代码审查与理解">代码审查与理解
 </h3><p>代码在 Markdown 文件里可能很难读，但用 HTML，我们可以渲染 diff、注释、流程图和模块。用 HTML 来理解智能体写的代码、审查代码，或者向正在审阅你代码的人解释一个 PR。</p>
-<p><img alt="一个 PR #482 的 HTML 代码审查页：展示了 lib/session.ts 的 diff，页边有附着到具体代码行的批注，标签分为 blocking、nit 和 nice。" class="gallery-image" data-flex-basis="384px" data-flex-grow="160" height="1280" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-06.png" srcset="/blog/p/claude-code-html-effectiveness/img-06_hu_747ac15e61ccbb10.png 800w, /blog/p/claude-code-html-effectiveness/img-06_hu_e22417be01c1dbaf.png 1600w, /blog/p/claude-code-html-effectiveness/img-06.png 2048w" width="2048"></p>
+<p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-06.png" class="image-link" data-pswp-width="2048" data-pswp-height="1280" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-06.png" width="2048" height="1280" alt="一个 PR #482 的 HTML 代码审查页：展示了 lib/session.ts 的 diff，页边有附着到具体代码行的批注，标签分为 blocking、nit 和 nice。" loading="lazy" decoding="async"></a><figcaption>一个 PR #482 的 HTML 代码审查页：展示了 lib/session.ts 的 diff，页边有附着到具体代码行的批注，标签分为 blocking、nit 和 nice。</figcaption></figure>
+</p>
 <p><em>代码审查：渲染出 diff，并在页边附上带严重程度标签的批注。</em></p>
 <p><strong>示例提示词：</strong></p>
 <p><em>帮我审查这个 PR，做一个 HTML artifact 来描述它。我对流式处理/背压这部分逻辑不太熟，请重点讲这里。把真实的 diff 渲染出来，并在页边加上内联批注，按严重程度给发现的问题做颜色标记，其他任何有助于传达概念的东西都可以加上。</em></p>
@@ -496,7 +257,8 @@
 <h3 id="设计与原型">设计与原型
 </h3><p>Claude Design 就是基于 HTML 的，因为 HTML 在设计上的表现力极强——即使你的最终载体不是 HTML。Claude 可以用 HTML 勾画设计，再用你选的语言（React、Swift 等）把它写出来。</p>
 <p>你也可以用 HTML 做交互动效的原型，比如动画、动作等。试着让 Claude 做滑块、旋钮之类的控件，把效果调到正好是你想要的样子。</p>
-<p><img alt="一个网页应用的设计 token 页面：带名称和十六进制色值的色板、字号层级、间距层级，以及主按钮、次按钮和幽灵按钮。" class="gallery-image" data-flex-basis="384px" data-flex-grow="160" height="1280" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-07.png" srcset="/blog/p/claude-code-html-effectiveness/img-07_hu_a0e7d04b198e3aa6.png 800w, /blog/p/claude-code-html-effectiveness/img-07_hu_d1e8367d4fc10d56.png 1600w, /blog/p/claude-code-html-effectiveness/img-07.png 2048w" width="2048"></p>
+<p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-07.png" class="image-link" data-pswp-width="2048" data-pswp-height="1280" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-07.png" width="2048" height="1280" alt="一个网页应用的设计 token 页面：带名称和十六进制色值的色板、字号层级、间距层级，以及主按钮、次按钮和幽灵按钮。" loading="lazy" decoding="async"></a><figcaption>一个网页应用的设计 token 页面：带名称和十六进制色值的色板、字号层级、间距层级，以及主按钮、次按钮和幽灵按钮。</figcaption></figure>
+</p>
 <p><em>设计：按实际效果渲染的设计 token 与组件。</em></p>
 <p><strong>示例提示词：</strong></p>
 <p><em>我想给一个新的结账按钮做原型：点击后播放一段动画，然后很快变成紫色。做一个 HTML 文件，带上几个滑块和选项，让我能尝试这个动画的不同参数，并给我一个复制按钮，用来复制调得比较好的参数。</em></p>
@@ -510,7 +272,8 @@
 <h3 id="报告研究与学习">报告、研究与学习
 </h3><p>Claude Code 非常擅长跨多个数据源综合信息，并把它们整理成易读的报告。你可以让 Claude 搜索你的 Slack、代码库、git 历史或互联网，再生成易于阅读的报告。</p>
 <p>你可以把它组织成一篇长 HTML 文档、一份交互式讲解，甚至一组幻灯片。让 Claude 用 SVG 画示意图，帮助可视化。</p>
-<p><img alt="一个题为“How rate limiting works”的讲解页，包含目录、TL;DR、四个可折叠的请求路径步骤（链接到源码行）、已读文件列表，以及分页切换的配置片段。" class="gallery-image" data-flex-basis="384px" data-flex-grow="160" height="900" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-08.png" srcset="/blog/p/claude-code-html-effectiveness/img-08_hu_6275302d39893e36.png 800w, /blog/p/claude-code-html-effectiveness/img-08.png 1440w" width="1440"></p>
+<p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-08.png" class="image-link" data-pswp-width="1440" data-pswp-height="900" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-08.png" width="1440" height="900" alt="一个题为“How rate limiting works”的讲解页，包含目录、TL;DR、四个可折叠的请求路径步骤（链接到源码行）、已读文件列表，以及分页切换的配置片段。" loading="lazy" decoding="async"></a><figcaption>一个题为“How rate limiting works”的讲解页，包含目录、TL;DR、四个可折叠的请求路径步骤（链接到源码行）、已读文件列表，以及分页切换的配置片段。</figcaption></figure>
+</p>
 <p><em>报告：一份带导航、可折叠步骤和分页代码片段的讲解页。</em></p>
 <p><strong>示例提示词：</strong></p>
 <p><em>我搞不懂我们的限流器到底是怎么工作的。读一下相关代码，做一个 HTML 讲解页：画一张令牌桶流程的图，给 3–4 个关键代码片段加注释，底部再加一个“坑点”小节。针对“只读一遍的人”来优化。</em></p>
@@ -525,7 +288,8 @@
 <h3 id="自定义编辑界面">自定义编辑界面
 </h3><p>有时候，只用文本框很难描述你想要的东西。遇到这种情况，我常常会让 Claude 为手头这件事专门做一个用完即弃的编辑器：它不是产品，也不是可复用的工具，而是一个只为这一份数据量身打造的单文件 HTML。</p>
 <p>诀窍是始终以“导出”收尾：放一个“复制为 JSON”或“复制为提示词”的按钮，把你在界面里做的操作变回可以粘贴进 Claude Code 或提交到文件里的东西。你仍然在回路里，但回路收紧了很多。</p>
-<p><img alt="一个 flags.yaml 编辑器，以表单形式呈现：开关按 streaming 和 billing 分组，其中一个开关带依赖警告，还有“复制 diff”按钮；剪贴板里只有两个改动的键，外加一段要粘贴进 Claude 的提示词。" class="gallery-image" data-flex-basis="436px" data-flex-grow="181" height="880" loading="lazy" sizes="(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px" src="/blog/p/claude-code-html-effectiveness/img-09.png" srcset="/blog/p/claude-code-html-effectiveness/img-09_hu_5845b61cdad1d5e8.png 800w, /blog/p/claude-code-html-effectiveness/img-09.png 1600w" width="1600"></p>
+<p><figure class="fata-figure"><a href="/blog/p/claude-code-html-effectiveness/img-09.png" class="image-link" data-pswp-width="1600" data-pswp-height="880" target="_blank" rel="noopener"><img src="/blog/p/claude-code-html-effectiveness/img-09.png" width="1600" height="880" alt="一个 flags.yaml 编辑器，以表单形式呈现：开关按 streaming 和 billing 分组，其中一个开关带依赖警告，还有“复制 diff”按钮；剪贴板里只有两个改动的键，外加一段要粘贴进 Claude 的提示词。" loading="lazy" decoding="async"></a><figcaption>一个 flags.yaml 编辑器，以表单形式呈现：开关按 streaming 和 billing 分组，其中一个开关带依赖警告，还有“复制 diff”按钮；剪贴板里只有两个改动的键，外加一段要粘贴进 Claude 的提示词。</figcaption></figure>
+</p>
 <p><strong>示例提示词：</strong></p>
 <ul>
 <li><em>我需要重新给这 30 个 Linear 工单排优先级。做一个 HTML 文件，每个工单是一张可拖拽的卡片，分成 Now / Next / Later / Cut 四列。先按你最好的判断预排一下。加一个“复制为 Markdown”按钮，把最终顺序连同每个分组的一行理由一起导出。</em></li>
@@ -554,162 +318,82 @@
 <p>从 <a class="link" href="https://claude.com/product/claude-code"  target="_blank" rel="noopener"
     >Claude Code</a> 开始。</p>
 <p><em>本文作者是 Thariq Shihipar，技术团队成员；文中表达的是他个人对用 HTML 文件配合 Claude Code 的看法——以及偏爱。</em></p>
-
-</section>
-
-
-    <footer class="article-meta article-footer">
-    
-    <section class="article-tags">
-        
-            <a href="/blog/tags/claude-code/">Claude Code</a>
-        
-            <a href="/blog/tags/html/">HTML</a>
-        
-            <a href="/blog/tags/ai/">AI</a>
-        
-            <a href="/blog/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/">工作流</a>
-        
-    </section>
-
-
-    
-    <section class="article-copyright inline-meta">
-        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
-</svg>
-
-
-
-        <span>本文采用 <a class="link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"  target="_blank" rel="noopener"
-    >CC BY-NC-SA 4.0</a> 许可协议。</span>
-    </section>
-    </footer>
-
-
-    
+</div>
+  <footer class="fata-manuscript__footer">
+    <div class="fata-tags"><a href="/blog/tags/claude-code/"># Claude Code</a><a href="/blog/tags/html/"># HTML</a><a href="/blog/tags/ai/"># AI</a><a href="/blog/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/"># 工作流</a></div>
+    <div class="fata-license">本文采用 <a class="link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"  target="_blank" rel="noopener"
+    >CC BY-NC-SA 4.0</a> 许可协议。</div>
+  </footer>
 </article>
 
-    
-
-    
-
-
-
-    
-        
-
-
-    
-
-    <footer class="site-footer">
-    <div class="footer-brand">
-        <b>Lyi</b>
-        <p>这里，是英雄启程的地方...</p>
-    </div>
-
-    <div class="footer-stats">
-    <span class="footer-stat footer-stat--running">本博客已稳定运行 <b class="running-days" id="runningdays" data-start="2026-10-16">76</b> 天</span>
-    <span class="footer-stat footer-stat--count">发表了 <b>2</b> 篇文章 · 总计 <b>3千</b> 字</span>
-</div>
-<script>
-(function () {
-    var el = document.getElementById('runningdays');
-    if (!el) return;
-    var start = new Date((el.getAttribute('data-start') || '').replace(/-/g, '/'));
-    if (isNaN(start.getTime())) return;
-    var days = Math.floor((Date.now() - start.getTime()) / 86400000);
-    if (days < 0) days = 0;
-    el.textContent = days.toLocaleString('zh-CN');
-})();
-</script>
-
-
-    <div class="footer-links">
-        <nav class="footer-nav" aria-label="页脚导航">
-            <a href="/blog/">主页</a>
-            <a href="/blog/archives/">博文</a>
-            <a href="/blog/reading/">阅读</a>
-            <a href="/blog/wuyu/">物语</a>
-            <a href="/blog/friends/">链接</a>
-            <a href="/blog/about/">关于</a>
-            <a href="/blog/search/">搜索</a>
-        </nav>
-        <div class="footer-social">
-            <a href="https://github.com/bxycode000" target="_blank" rel="noopener">GitHub</a>
-            <a href="/blog/index.xml">RSS</a>
-        </div>
-    </div>
-
-    <div class="footer-bottom">
-        <span>
-            &copy;2026 Lyi
-        </span>
-        <span>使用 Hugo 构建 · 主题 Stack</span>
-    </div>
-</footer>
-
-
-    
-
-
-
+<nav class="fata-adjacent" aria-label="相邻手稿">
+  <a href="/blog/p/hello-world/"><small>← 较早的手稿</small><span>Hello World</span></a>
+  
+</nav>
 
 <script type="module">
-    import gallery from '\/blog\/ts\/gallery.js';
-
-    const articleContent = document.querySelector('.article-content');
-    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
-
-    if (shouldLoad) {
-        gallery(articleContent);
-
-        const PhotoSwipeLightbox = (await import("\/blog\/vendor\/photoswipe\/photoswipe-lightbox.esm.min.b82c385604f90cc77082d8e1bd4f5ef7c9d3da62d95dcc3ff1691a4eb0dddd12.js")).default;
-        const styleHref = "\/blog\/vendor\/photoswipe\/photoswipe.min.7354347c3134f12d4f8abc8cf1a462f9ab2fbdd45e8f8807b798fdf05b8de2fa.css";
-
-        const styleTag = document.createElement('link');
-        styleTag.rel = 'stylesheet';
-        styleTag.href = styleHref;
-        document.head.appendChild(styleTag);
-
-        const lightbox = new PhotoSwipeLightbox({
-            gallerySelector: '.article-content',
-            childSelector: 'figure a.image-link',
-            pswpModule: () => import("\/blog\/vendor\/photoswipe\/photoswipe.esm.min.542069771beb34dc461cdb9374da8af643c591ebf65d8ec36331dd9a0681ebd4.js")
-        });
-        lightbox.init();
-    }
+import PhotoSwipeLightbox from '\/blog\/vendor\/photoswipe\/photoswipe-lightbox.esm.min.js';
+const root = document.querySelector('.article-content');
+if (root) {
+  const images = [...root.querySelectorAll('.image-link img')];
+   
+  images.forEach(img => {
+    const update = () => {
+      const a = img.closest('a');
+      if (img.naturalWidth) { a.dataset.pswpWidth = img.naturalWidth; a.dataset.pswpHeight = img.naturalHeight; }
+    };
+    if (img.complete) update(); else { img.addEventListener('load', update, {once:true}); img.addEventListener('error', update, {once:true}); }
+  });
+  if (images.length) new PhotoSwipeLightbox({ gallery: root, children: 'a.image-link', pswpModule: () => import('\/blog\/vendor\/photoswipe\/photoswipe.esm.min.js'), showHideAnimationType: 'fade', bgOpacity: 0.94 }).init();
+}
 </script>
 
-    
 
-            </main>
-        </div><div class="reading-topbar" aria-hidden="true"><span class="reading-topbar-fill" data-rail-topbar></span></div>
-
-<aside class="article-rail" aria-label="阅读导航">
-    <div class="rail-title">
-        <a href="#">用 Claude Code：HTML 不可思议的有效性</a>
-    </div>
-    <div class="rail-label">目录</div>
-    <nav class="rail-tree" aria-label="文章目录"><a class="rail-link rail-link--h2" href="#%e4%b8%ba%e4%bb%80%e4%b9%88%e7%94%a8-html" data-group="0" title="为什么用 HTML？"><span class="rail-br" aria-hidden="true">├</span><span class="rail-text">为什么用 HTML？</span></a><a class="rail-link rail-link--h3" href="#%e4%bf%a1%e6%81%af%e5%af%86%e5%ba%a6" data-group="0" title="信息密度"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">信息密度</span></a><a class="rail-link rail-link--h3" href="#%e8%a7%86%e8%a7%89%e6%b8%85%e6%99%b0%e4%b8%8e%e6%98%93%e8%af%bb" data-group="0" title="视觉清晰与易读"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">视觉清晰与易读</span></a><a class="rail-link rail-link--h3" href="#%e6%98%93%e4%ba%8e%e5%88%86%e4%ba%ab" data-group="0" title="易于分享"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">易于分享</span></a><a class="rail-link rail-link--h3" href="#%e5%8f%8c%e5%90%91%e4%ba%a4%e4%ba%92" data-group="0" title="双向交互"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">双向交互</span></a><a class="rail-link rail-link--h3" href="#%e6%95%b0%e6%8d%ae%e6%91%84%e5%8f%96" data-group="0" title="数据摄取"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">数据摄取</span></a><a class="rail-link rail-link--h2" href="#%e4%b8%8a%e6%89%8b" data-group="1" title="上手"><span class="rail-br" aria-hidden="true">├</span><span class="rail-text">上手</span></a><a class="rail-link rail-link--h2" href="#%e4%bd%bf%e7%94%a8%e5%9c%ba%e6%99%af" data-group="2" title="使用场景"><span class="rail-br" aria-hidden="true">├</span><span class="rail-text">使用场景</span></a><a class="rail-link rail-link--h3" href="#%e8%a7%84%e6%a0%bc%e8%a7%84%e5%88%92%e4%b8%8e%e6%8e%a2%e7%b4%a2" data-group="2" title="规格、规划与探索"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">规格、规划与探索</span></a><a class="rail-link rail-link--h3" href="#%e4%bb%a3%e7%a0%81%e5%ae%a1%e6%9f%a5%e4%b8%8e%e7%90%86%e8%a7%a3" data-group="2" title="代码审查与理解"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">代码审查与理解</span></a><a class="rail-link rail-link--h3" href="#%e8%ae%be%e8%ae%a1%e4%b8%8e%e5%8e%9f%e5%9e%8b" data-group="2" title="设计与原型"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">设计与原型</span></a><a class="rail-link rail-link--h3" href="#%e6%8a%a5%e5%91%8a%e7%a0%94%e7%a9%b6%e4%b8%8e%e5%ad%a6%e4%b9%a0" data-group="2" title="报告、研究与学习"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">报告、研究与学习</span></a><a class="rail-link rail-link--h3" href="#%e8%87%aa%e5%ae%9a%e4%b9%89%e7%bc%96%e8%be%91%e7%95%8c%e9%9d%a2" data-group="2" title="自定义编辑界面"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">自定义编辑界面</span></a><a class="rail-link rail-link--h2" href="#%e5%b8%b8%e8%a7%81%e9%97%ae%e9%a2%98" data-group="3" title="常见问题"><span class="rail-br" aria-hidden="true">├</span><span class="rail-text">常见问题</span></a><a class="rail-link rail-link--h3" href="#%e9%9a%be%e9%81%93%e4%b8%8d%e6%98%af%e6%95%88%e7%8e%87%e6%9b%b4%e4%bd%8e%e5%90%97" data-group="3" title="难道不是效率更低吗？"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">难道不是效率更低吗？</span></a><a class="rail-link rail-link--h3" href="#%e7%8e%b0%e5%9c%a8%e4%bb%80%e4%b9%88%e6%97%b6%e5%80%99%e8%bf%98%e7%94%a8-markdown" data-group="3" title="现在什么时候还用 Markdown？"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">现在什么时候还用 Markdown？</span></a><a class="rail-link rail-link--h3" href="#%e8%bf%99%e6%98%af%e4%bd%a0%e6%9b%bf%e4%bb%a3%e8%a7%84%e5%88%92%e7%9a%84%e6%96%b9%e5%bc%8f%e5%90%97" data-group="3" title="这是你替代规划的方式吗？"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">这是你替代规划的方式吗？</span></a><a class="rail-link rail-link--h2" href="#%e4%b8%8e-claude-%e4%bf%9d%e6%8c%81%e5%90%8c%e6%ad%a5" data-group="4" title="与 Claude 保持同步"><span class="rail-br" aria-hidden="true">└</span><span class="rail-text">与 Claude 保持同步</span></a></nav>
-
-    <div class="rail-label rail-label--prog">阅读进度</div>
-    <div class="rail-prog" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="文章阅读进度">
-        <span class="rail-bar" aria-hidden="true"><b data-rail-fill></b><span data-rail-rest>░░░░░░░░░░░░░░░░░░░░░░░░░░░░</span></span>
-        <span class="rail-meta"><span class="rail-pct" data-rail-pct>00%</span><span class="rail-time">8 分钟</span></span>
-    </div>
-
-    <a class="rail-top" href="#"><span class="rail-br" aria-hidden="true">↑</span>回到顶部</a>
+</main>
+    <aside class="fata-instruments" aria-label="馆中的仪器">
+      <button class="fata-theme-toggle" type="button" data-theme-toggle aria-pressed="false"><span class="fata-theme-toggle__icon" aria-hidden="true">◐</span><span data-theme-toggle-text>让晨光照入手稿</span><small>夜馆 / 晨光</small></button>
+      <aside class="fata-tools" aria-label="阅读仪器">
+  <section class="fata-now">
+    <p class="fata-eyebrow">AT THIS MOMENT</p>
+    <div class="fata-now__time" data-local-time>--:--</div>
+    <p class="fata-now__date" data-local-date>此刻 · 夜馆</p>
+    <p class="fata-now__note"><span class="fata-status-dot" aria-hidden="true"></span><span data-theme-label>夜馆已点灯</span></p>
+  </section>
+    <div class="fata-tools__reading">
+      <div class="reading-topbar" aria-hidden="true"><span class="reading-topbar-fill" data-rail-topbar></span></div>
+<aside class="article-rail" aria-label="章节目录与阅读进度">
+  <div class="rail-title"><a href="#">用 Claude Code：HTML 不可思议的有效性</a></div><div class="rail-label">章节目录</div><nav class="rail-tree" aria-label="文章目录"><a class="rail-link rail-link--h2" href="#%e4%b8%ba%e4%bb%80%e4%b9%88%e7%94%a8-html" data-group="0" title="为什么用 HTML？"><span class="rail-br" aria-hidden="true">01</span><span class="rail-text">为什么用 HTML？</span></a><a class="rail-link rail-link--h3" href="#%e4%bf%a1%e6%81%af%e5%af%86%e5%ba%a6" data-group="0" title="信息密度"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">信息密度</span></a><a class="rail-link rail-link--h3" href="#%e8%a7%86%e8%a7%89%e6%b8%85%e6%99%b0%e4%b8%8e%e6%98%93%e8%af%bb" data-group="0" title="视觉清晰与易读"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">视觉清晰与易读</span></a><a class="rail-link rail-link--h3" href="#%e6%98%93%e4%ba%8e%e5%88%86%e4%ba%ab" data-group="0" title="易于分享"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">易于分享</span></a><a class="rail-link rail-link--h3" href="#%e5%8f%8c%e5%90%91%e4%ba%a4%e4%ba%92" data-group="0" title="双向交互"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">双向交互</span></a><a class="rail-link rail-link--h3" href="#%e6%95%b0%e6%8d%ae%e6%91%84%e5%8f%96" data-group="0" title="数据摄取"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">数据摄取</span></a><a class="rail-link rail-link--h2" href="#%e4%b8%8a%e6%89%8b" data-group="1" title="上手"><span class="rail-br" aria-hidden="true">02</span><span class="rail-text">上手</span></a><a class="rail-link rail-link--h2" href="#%e4%bd%bf%e7%94%a8%e5%9c%ba%e6%99%af" data-group="2" title="使用场景"><span class="rail-br" aria-hidden="true">03</span><span class="rail-text">使用场景</span></a><a class="rail-link rail-link--h3" href="#%e8%a7%84%e6%a0%bc%e8%a7%84%e5%88%92%e4%b8%8e%e6%8e%a2%e7%b4%a2" data-group="2" title="规格、规划与探索"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">规格、规划与探索</span></a><a class="rail-link rail-link--h3" href="#%e4%bb%a3%e7%a0%81%e5%ae%a1%e6%9f%a5%e4%b8%8e%e7%90%86%e8%a7%a3" data-group="2" title="代码审查与理解"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">代码审查与理解</span></a><a class="rail-link rail-link--h3" href="#%e8%ae%be%e8%ae%a1%e4%b8%8e%e5%8e%9f%e5%9e%8b" data-group="2" title="设计与原型"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">设计与原型</span></a><a class="rail-link rail-link--h3" href="#%e6%8a%a5%e5%91%8a%e7%a0%94%e7%a9%b6%e4%b8%8e%e5%ad%a6%e4%b9%a0" data-group="2" title="报告、研究与学习"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">报告、研究与学习</span></a><a class="rail-link rail-link--h3" href="#%e8%87%aa%e5%ae%9a%e4%b9%89%e7%bc%96%e8%be%91%e7%95%8c%e9%9d%a2" data-group="2" title="自定义编辑界面"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">自定义编辑界面</span></a><a class="rail-link rail-link--h2" href="#%e5%b8%b8%e8%a7%81%e9%97%ae%e9%a2%98" data-group="3" title="常见问题"><span class="rail-br" aria-hidden="true">04</span><span class="rail-text">常见问题</span></a><a class="rail-link rail-link--h3" href="#%e9%9a%be%e9%81%93%e4%b8%8d%e6%98%af%e6%95%88%e7%8e%87%e6%9b%b4%e4%bd%8e%e5%90%97" data-group="3" title="难道不是效率更低吗？"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">难道不是效率更低吗？</span></a><a class="rail-link rail-link--h3" href="#%e7%8e%b0%e5%9c%a8%e4%bb%80%e4%b9%88%e6%97%b6%e5%80%99%e8%bf%98%e7%94%a8-markdown" data-group="3" title="现在什么时候还用 Markdown？"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">现在什么时候还用 Markdown？</span></a><a class="rail-link rail-link--h3" href="#%e8%bf%99%e6%98%af%e4%bd%a0%e6%9b%bf%e4%bb%a3%e8%a7%84%e5%88%92%e7%9a%84%e6%96%b9%e5%bc%8f%e5%90%97" data-group="3" title="这是你替代规划的方式吗？"><span class="rail-br" aria-hidden="true">·</span><span class="rail-text">这是你替代规划的方式吗？</span></a><a class="rail-link rail-link--h2" href="#%e4%b8%8e-claude-%e4%bf%9d%e6%8c%81%e5%90%8c%e6%ad%a5" data-group="4" title="与 Claude 保持同步"><span class="rail-br" aria-hidden="true">05</span><span class="rail-text">与 Claude 保持同步</span></a>
+  </nav>
+  <div class="rail-label rail-label--prog">阅读进度</div><div class="rail-prog" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="文章阅读进度"><span class="rail-bar" aria-hidden="true"><b data-rail-fill></b><span data-rail-rest>░░░░░░░░░░░░░░░░░░░░░░░░░░░░</span></span><span class="rail-meta"><span class="rail-pct" data-rail-pct>00%</span><span class="rail-time">28 格 · 10 分钟</span></span></div>
+  <a class="rail-top" href="#"><span class="rail-br" aria-hidden="true">↑</span>回到卷首</a>
 </aside>
 
+      <section class="fata-bookmark" data-bookmark-panel hidden>
+        <p class="fata-eyebrow">AN UNFINISHED CHAPTER</p>
+        <p data-bookmark-title>在这里留下了一枚书签。</p>
+        <a href="#" class="fata-text-link" data-bookmark-continue>继续阅读 <span aria-hidden="true">→</span></a>
+        <button type="button" class="fata-clear" data-bookmark-clear>清除阅读位置</button>
+      </section>
+    </div>
+  <p class="fata-local-note">时间取自本机。书签仅保存在此浏览器，不上传，不跟踪。</p>
+</aside>
 
+    </aside>
+  </div>
+  <dialog class="fata-index" data-search-dialog aria-labelledby="fata-index-title">
+  <div class="fata-index__inner">
+    <div class="fata-index__head">
+      <div><p class="fata-eyebrow">THE INDEX OF THE HOUSE</p><h2 id="fata-index-title">馆中索引</h2></div>
+      <button class="fata-icon-button" type="button" data-search-close aria-label="关闭索引">关闭 <kbd>Esc</kbd></button>
+    </div>
+    <label class="fata-index__label" for="fata-search-input">寻找一篇文章或一页手稿</label>
+    <input id="fata-search-input" class="fata-index__input" data-search-input type="search" placeholder="输入标题、摘要或分类…" autocomplete="off" spellcheck="false">
+    <p class="fata-index__hint" data-search-status>以标题与摘要检索，不发送任何搜索词。</p>
+    <div class="fata-index__results" data-search-results></div>
+    <footer><span><kbd>↑</kbd> <kbd>↓</kbd> 选择</span><span><kbd>Enter</kbd> 开启</span><span><kbd>Esc</kbd> 返回</span></footer>
+  </div>
+</dialog>
 
-
-
-<script type="text/javascript" src="/blog/ts/main.aacde0fe843a61e74e2ce59e0ca339c689d89deeb1a57cd187661e9d0df02c5b.js" defer></script>
-
-
-    </body>
+  <div class="fata-toast" role="status" aria-live="polite" data-toast></div>
+  <div class="fata-scroll-memory" data-scroll-memory hidden><a href="#" data-scroll-memory-link>继续上次阅读 <span data-scroll-memory-title></span> →</a><button type="button" data-bookmark-clear aria-label="清除上次阅读位置">×</button></div></body>
 </html>
